@@ -5,3 +5,11 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b19
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
 #EXTINF:-1 group-title="Kids" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/zbcatun.png",ZB Cartoon (1080p)
 https://server.zillarbarta.com/zbcatun/video.m3u8
+#EXTINF:-1 tvg-id="DBCNews.bd" group-title="Bangladesh News",DBC News
+http://103.159.4.38:5868/BD-BANGLA-13/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="JamunaTV.bd" group-title="Bangladesh News",Jamuna TV
+http://103.159.4.38:5868/BD-BANGLA-4/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="EkattorTV.bd" group-title="Bangladesh News",Ekattor TV
+http://103.159.4.38:5868/BD-BANGLA-7/tracks-v1a1/mono.m3u8
